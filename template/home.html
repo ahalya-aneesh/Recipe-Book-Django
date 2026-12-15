@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <title>Recipe Book</title>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="/">
+            Recipe Book
+        </a>
+
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="/">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#features">Features</a>
+            <a class="nav-link" href="#contact">Contact</a>
+            <a class="nav-link" href="/login/">Login</a>
+            <a class="nav-link" href="/display_register1/">Register</a>
+        </div>
+
+    </div>
+</nav>
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <h1>Discover the Joy of Cooking</h1>
+
+            <p >
+                    Explore delicious recipes, save your favourites,
+                    and create your own collection of meals.
+                </p>
+
+                <a href="/display_register1/" class="btn btn-success">
+                    Get Started
+                </a>
+
+                <a href="#about" class="btn btn-outline-success">
+                    Learn More
+                </a>
+            </div>
+
+            <div class="col-lg-6">
+                <img src="/media/image/hero2.jpg"
+                     class="img-fluid rounded"
+                     alt="Healthy food">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <h2>About Recipe Book</h2>
+
+                <p>
+                    Recipe Book is a simple platform for food lovers
+                    to explore, create and manage their favourite recipes.
+                </p>
+
+                <p>
+                    Organize your cooking ideas in one place and
+                    make your cooking journey more enjoyable.
+                </p>
+
+                <a href="/display_register1/" class="btn btn-success">
+                    Join Us
+                </a>
+            </div>
+
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800"
+                     class="img-fluid rounded"
+                     alt="Cooking in a kitchen">
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- features -->
+
+<section id="features" class="features-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>What You Can Do</h2>
+            <p>Everything you need to organize your cooking journey.</p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="feature-card">
+                    <h4>Add Recipes</h4>
+                    <p>Save your favourite recipes in one place.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="feature-card">
+                    <h4>Manage Recipes</h4>
+                    <p>Edit, update and organize your recipes easily.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="feature-card">
+                    <h4>Explore Recipes</h4>
+                    <p>Build your personal collection of delicious meals.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- contact -->
+
+<section id="contact" class="contact-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Get In Touch</h2>
+            <p>Have questions or suggestions? We'd love to hear from you.</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control"
+                               placeholder="Enter your name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Your Email</label>
+                        <input type="email" class="form-control"
+                               placeholder="Enter your email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="5"
+                                  placeholder="Write your message"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-success">
+                        Send Message
+                    </button>
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- footer -->
+
+<footer class="footer-section">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-6">
+                <h3>Recipe Book</h3>
+                <p>
+                    Discover, create and manage your
+                    favourite recipes in one place.
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <h5>Quick Links</h5>
+
+                <a href="/">Home</a>
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+            <p>
+                © 2026 Recipe Book. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+    
+</body>
+</html>

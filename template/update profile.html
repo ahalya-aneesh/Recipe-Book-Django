@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="{% static 'style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    
+</head>
+<body>
+    
+    <nav class="navbar login-navbar">
+    <div class="container-fluid d-flex flex-column align-items-center">
+
+        <h3 class="text-center mb-0">Recipe Book</h3>
+
+        <ul class="navbar-nav mt-3">
+            <li class="nav-item me-3">
+                <a href="/display_recipebook/" class="class1">Home</a>
+            </li>
+
+            <li class="nav-item me-3">
+                <a href="/display_add_recipe/" class="class1">Add recipe</a>
+            </li>
+
+            <li class="nav-item me-3">
+                <a href="/display_recipe_table/" class="class1">My recipe</a>
+            </li>
+
+            <li class="nav-item me-3">
+                <a href="/update_profile/" class="class1">Update profile</a>
+            </li>
+
+            <li class="nav-item me-3">
+                <a href="/logout/" class="class1">Logout</a>
+            </li>
+        </ul>
+
+    </div>
+</nav>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+               <div class="login-card">
+                    <h3 class="text-center mb-4">Update profile</h3>
+
+                    <form action="/update/" method="post">
+                        {% csrf_token %}
+                        {% for x in my_user %}
+                        <div class="mb-3">
+                            <input type="hidden" name="user_id" value="{{x.id}}">
+                            <label for="username" class="form-label">Username</label>
+                            <input type="text" class="form-control" id="username" name="username" required value="{{x.username}}">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" value="{{x.Email}}" required>
+                          <p>{{msg}}</p>
+                        </div>
+                        <button type="submit" class="btn login-btn w-100">Update</button>
+
+                        {% endfor%}
+                    </form>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
